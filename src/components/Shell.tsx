@@ -9,7 +9,7 @@ export const Logo = ({ light, small }: { light?: boolean; small?: boolean }) => 
     <div className={cn('flex items-center justify-center rounded-xl bg-gradient-to-b from-[#ffe28a] via-gold-400 to-[#d8981e] font-display text-ink-950 shadow-md shadow-gold-500/30', small ? 'h-8 w-8 text-lg' : 'h-10 w-10 text-xl')}>G</div>
     <div className="leading-none">
       <div className={cn('font-display tracking-wider', small ? 'text-lg' : 'text-xl', light ? 'text-white' : 'text-ink-950')}>GCAP</div>
-      <div className={cn('mt-1 text-[10px] font-medium uppercase tracking-[0.2em]', light ? 'text-gold-300' : 'text-gold-600')}>Communauté GCAP11</div>
+      <div className={cn('mt-1 text-[10px] font-medium uppercase tracking-[0.2em]', light ? 'text-gold-300' : 'text-gold-600')}>Communauté GCAP</div>
     </div>
   </div>
 )
