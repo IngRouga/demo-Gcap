@@ -158,7 +158,7 @@ export const CONSULTANTS: Consultant[] = [
 ]
 
 export const PARTICIPANTS: Participant[] = [
-  { id: 'pa1', name: 'Amina Koné', email: 'demo@gcap11.com', phone: '+225 07 00 00 01 01', status: 'Officiel', activation: 'Activé' },
+  { id: 'pa1', name: 'Amina Koné', email: 'rougatech@gmail.com', phone: '+225 07 00 00 01 01', status: 'Officiel', activation: 'Activé' },
   { id: 'pa2', name: 'Fatoumata Diop', email: 'f.diop@teranga-foods.example', phone: '+221 77 000 12 34', status: 'Officiel', activation: 'Activé' },
   { id: 'pa3', name: 'Kwame Asante', email: 'k.asante@solarkit.example', phone: '+228 90 00 45 67', status: 'Officiel', activation: 'Activé' },
   { id: 'pa4', name: 'Estelle Nguema', email: 'e.nguema@nguema-conseil.example', phone: '+241 06 00 78 90', status: 'Officiel', activation: 'Code envoyé' },
@@ -185,7 +185,7 @@ export const REQUESTS: AccessRequest[] = [
 ]
 
 export const ADMIN_MEMBERS: AdminMember[] = [
-  { id: 'am1', name: 'Amina Koné', email: 'demo@gcap11.com', plan: 'standard', joined: '10 mars 2026', lastSeen: 'Aujourd’hui', status: 'Actif' },
+  { id: 'am1', name: 'Amina Koné', email: 'rougatech@gmail.com', plan: 'standard', joined: '10 mars 2026', lastSeen: 'Aujourd’hui', status: 'Actif' },
   { id: 'am2', name: 'Fatoumata Diop', email: 'f.diop@teranga-foods.example', plan: 'vip', joined: '12 mars 2026', lastSeen: 'Aujourd’hui', status: 'Actif' },
   { id: 'am3', name: 'Kwame Asante', email: 'k.asante@solarkit.example', plan: 'premium', joined: '03 avr. 2026', lastSeen: 'Hier', status: 'Actif' },
   { id: 'am4', name: 'Moussa Traoré', email: 'm.traore@paylagune.example', plan: 'premium', joined: '21 fév. 2026', lastSeen: 'Il y a 3 jours', status: 'Actif' },

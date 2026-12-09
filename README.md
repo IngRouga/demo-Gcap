@@ -34,7 +34,7 @@ n'importe quel hébergement statique (Netlify, Vercel, GitHub Pages, S3, simple 
 
 | Espace | E-mail | Mot de passe |
 |---|---|---|
-| Membre | `demo@gcap11.com` | `GCAP2026` |
+| Membre | `rougatech@gmail.com` (ou `demo@gcap11.com`) | `GCAP2026` |
 | Administrateur | `admin@gcap11.com` | `ADMIN2026` |
 
 Ces identifiants sont affichés sur l'écran de connexion (boutons « Entrer » / « Pré-remplir »). La connexion est simulée.

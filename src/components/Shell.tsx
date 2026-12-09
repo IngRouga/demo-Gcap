@@ -118,7 +118,7 @@ function TopBar({ admin, onMenu }: { admin?: boolean; onMenu: () => void }) {
               : <Avatar name={profile.fullName} src={profile.photo} hue={profile.hue} size={36} />}
             <span className="hidden text-left leading-tight md:block">
               <span className="block text-sm font-semibold">{admin ? 'Administrateur' : profile.fullName}</span>
-              <span className="block text-xs text-ink-500">{admin ? 'admin@gcap11.com' : 'demo@gcap11.com'}</span>
+              <span className="block text-xs text-ink-500">{admin ? 'admin@gcap11.com' : 'rougatech@gmail.com'}</span>
             </span>
           </button>
           {menu && (

@@ -4,7 +4,7 @@ import { ADMIN_MEMBERS, CODES, CONSULTANTS, COURSES, DEMO_PROFILE, PARTICIPANTS,
 
 /* Identifiants de démonstration — connexion SIMULÉE, aucune authentification réelle. */
 export const DEMO_ACCOUNTS = {
-  member: { email: 'demo@gcap11.com', password: 'GCAP2026' },
+  member: { email: 'rougatech@gmail.com', password: 'GCAP2026' },
   admin: { email: 'admin@gcap11.com', password: 'ADMIN2026' },
 }
 export type Role = 'member' | 'admin'
@@ -61,7 +61,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   const login = useCallback((email: string, pw: string): Role | null => {
     const e = email.trim().toLowerCase()
-    const r: Role | null = e === DEMO_ACCOUNTS.member.email && pw === DEMO_ACCOUNTS.member.password ? 'member'
+    const r: Role | null = (e === DEMO_ACCOUNTS.member.email || e === 'demo@gcap11.com') && pw === DEMO_ACCOUNTS.member.password ? 'member'
       : e === DEMO_ACCOUNTS.admin.email && pw === DEMO_ACCOUNTS.admin.password ? 'admin' : null
     if (r) setRole(r)
     return r
