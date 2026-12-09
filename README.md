@@ -8,17 +8,6 @@ le futur produit au promoteur du projet.
 
 **Stack :** React 19 · TypeScript · Vite · Tailwind CSS 4 · Lucide icons
 
-## Déploiement (site statique)
-
-Le site déjà construit est versionné dans **`dist/`** : il suffit de publier ce dossier tel quel (aucune étape de build côté hébergeur).
-
-- **Publier le dossier `dist/`** (répertoire de publication = `dist`, pas de commande de build), ou
-- laisser l'hébergeur construire : commande `npm install && npm run build`, répertoire de publication `dist`.
-
-⚠️ Ne publiez pas la racine du dépôt : son `index.html` est le fichier source (il charge `/src/main.tsx`) et la page resterait blanche.
-Ouvrir `dist/index.html` directement dans le navigateur (`file://`) ne fonctionne pas non plus : il faut un serveur HTTP (`npm run preview`).
-Après chaque modification : `npm run build` puis commit du dossier `dist/`.
-
 ## Identité visuelle
 
 Palette et typographies reprises de www.gcap11.com : violet nuit (`#12042a` → `#3a0f8f`), or (`#f3c143`, dégradé de boutons),
