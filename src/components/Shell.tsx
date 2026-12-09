@@ -159,7 +159,7 @@ export function Shell({ nav, admin, children }: { nav: NavItem[]; admin?: boolea
       <div className="lg:pl-72">
         <TopBar admin={admin} onMenu={() => setOpen(true)} />
         <main className="mx-auto max-w-7xl px-4 py-7 sm:px-8 sm:py-9">{loading ? <PageSkeleton /> : <div key={path}>{children}</div>}</main>
-        <footer className="px-8 pb-8 text-center text-xs text-ink-400">© 2026 GCAP · Communauté GCAP11</footer>
+        <footer className="px-8 pb-8 text-center text-xs text-ink-400">© 2026 GCAP · Communauté GCAP11 · Powered by <a href="https://www.rougatech.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-gold-600 transition hover:text-gold-500">RougaTech</a></footer>
       </div>
     </div>
   )

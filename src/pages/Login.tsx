@@ -46,7 +46,7 @@ export default function Login() {
               })}
             </div>
           </div>
-          <p className="relative text-xs text-ink-400">© 2026 GCAP · Communauté GCAP11</p>
+          <p className="relative text-xs text-ink-400">© 2026 GCAP · Communauté GCAP11 · Powered by <a href="https://www.rougatech.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-gold-500 transition hover:text-gold-400">RougaTech</a></p>
         </div>
 
         {/* Formulaire */}
